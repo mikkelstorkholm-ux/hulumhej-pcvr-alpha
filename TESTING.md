@@ -4,7 +4,7 @@
 
 ## Before your first launch
 
-Follow the [installation guide](README.md#installation) for Full or Slim. In the extracted **Hulumhej Alpha** folder, run `Install HH.cmd` and wait for `HULUMHEJ_INSTALL_PASS`. Then run `Verify HH.cmd` and check for `HH_ALPHA_CHECK_PASS`. If you’re using your own Stash server, run `Configure HH.cmd` to set its URL before starting HH.
+[Download HH-Setup-163.exe](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/releases/download/v0.1.0-alpha.163/HH-Setup-163.exe) separately. Close HH and its launcher. Use **Browse** to choose your extracted **Hulumhej Alpha** folder and click **Install and verify**. A new copy runs `Install HH.cmd` first. An existing installation skips that step. Both run `Verify HH.cmd`. Check for `HH_ALPHA_CHECK_PASS` before starting HH. See the [installation guide](README.md#installation) for the manual route, **Configure My Stash** and optional GPU effects.
 
 ## Start with one clip
 
@@ -17,6 +17,11 @@ Follow the [installation guide](README.md#installation) for Full or Slim. In the
 ## Try Native 3D in Alpha 163
 
 Choose a regular 2D clip with a moving subject against a bright background. Select **Native 3D** under MainCube and open **3D Setup → Edges**. Replay the same few seconds with **Smooth edge** (the default) and **Edge-aware**. Watch the outline of the moving subject. Let us know if you see flicker, halos or missing detail.
+
+## If you installed an optional effect
+
+- For **NVIDIA VFG**, open **Native 3D → 3D Setup → Motion**. Compare the same 30 fps clip at 0.25× with VFG off and on. If the switch says **Frame generation 2×**, HH is using its own interpolation.
+- For **Visual Enhancer**, open **Picture** and compare the same 720p or 1080p 2D clip with **DLSS 5 · Visual Enhancer** off and on.
 
 ## What to report
 
