@@ -26,10 +26,14 @@ Jump to [150 moving previews](https://hurlumhej-vr.web.app/#demo-player-live/mir
 **Adults only (18+).** Get the archive password privately from the developer before downloading. If you have an invitation, reply privately.
 
 **[Full · 7.21 GB · 4 parts](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/releases/tag/v0.1.0-alpha.163)**<br>
-Start in a local Stash library with 249 demo clips. You can connect your own server later. Allow 25 GB of free space.
+**Full includes both Demo Stash (249 clips) and My Stash.** Switch between the demo and your own Stash server in the same installation. The libraries stay separate. Allow 25 GB of free space.
 
 **[Slim · 1.19 GB · 1 file](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/releases/tag/v0.1.0-alpha.163)**<br>
-Use your own Stash server. Allow 10 GB of free space. This build cannot sign in or use an API key. If your server requires authentication, keep it enabled and use **Full → Demo Stash**.
+Slim connects to your own Stash server only. Allow 10 GB of free space.
+
+**Using your own Stash in either edition**
+
+With HH closed, run `Configure HH.cmd` and enter your Stash server URL. Run `Start HH.cmd` and follow the My Stash instructions in `START HERE.txt`. In Full, use the Stash profile controls to switch back to Demo Stash. Neither edition can sign in or use an API key. If your server requires authentication, keep it enabled and use **Full → Demo Stash**.
 
 You need 64-bit Windows, OpenGL 4.5, a PC VR headset and SteamVR as your OpenXR runtime. My Stash starts read-only. Saving markers or ratings to your own server requires write access.
 
