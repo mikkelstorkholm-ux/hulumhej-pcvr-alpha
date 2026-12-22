@@ -35,6 +35,8 @@ Slim connects to your own Stash server only. Allow 10 GB of free space.
 
 **Full and Slim both include Native 3D.** It converts regular 2D video to stereo in real time. Smooth edge is on by default to reduce flicker along moving outlines. No separate 3D software is required.
 
+**Want smooth super slow motion in Native 3D?** For a 30 fps clip at 0.25× speed, you need **NVIDIA Video Frame Generation (VFG)** to target 30 fps. At quarter speed, the clip supplies just 7.5 frames per second. VFG can generate three extra frames between each pair. The built-in 2× option cannot reach that target. Actual playback depends on your GPU and the clip.
+
 The **Frame generation 2×** switch in Native 3D uses Hurlumhej’s built-in interpolation. It can add one intermediate frame between consecutive video frames at supported playback rates.
 
 **Neither edition includes NVIDIA Video Frame Generation (VFG) or NVIDIA DLSS 5.** The experimental Visual Enhancer shown as “DLSS 5” in some test builds is also excluded.
