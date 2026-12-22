@@ -1,6 +1,6 @@
-# First headset test · Alpha 136 R2
+# First headset test · Alpha 163
 
-[Download the Windows alpha and follow the installation steps](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/releases/tag/v0.1.0-alpha.136-r2). This private test is for adults who have the archive password. Both editions contain adult gallery files.
+[Download the Windows alpha and follow the installation steps](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/releases/tag/v0.1.0-alpha.163). This private test is for adults who have the archive password. Full includes 249 demo clips. Slim comes without a video library and connects to your own Stash server.
 
 ## Start with one clip
 
@@ -9,6 +9,10 @@
 3. Point at a preview and pull the trigger. Try the other hand. Check whether each pointer lines up with its target.
 4. Turn up the volume. It starts at zero. Pause, seek, resume and select another clip. Try returning to the same set of previews.
 5. If playback stutters, compare a 1080p clip in 2D with 10–20 previews against your original settings. Note which change helped.
+
+## Try Native 3D in Alpha 163
+
+Choose a regular 2D clip with a moving subject against a bright background. Select **Native 3D** under MainCube and open **3D Setup → Edges**. Replay the same few seconds with **Smooth edge** (the default) and **Edge-aware**. Watch the outline of the moving subject. Let us know if you see flicker, halos or missing detail.
 
 ## What to report
 
