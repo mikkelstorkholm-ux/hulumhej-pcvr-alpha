@@ -19,7 +19,7 @@
 [![A Steam Frame recording with a rocket launch surrounded by previews in the Moon room.](media/player-live138.webp)](https://hurlumhej-vr.web.app/#demo-player-live)
 
 [**Watch the Steam Frame recording · 6:26**](https://hurlumhej-vr.web.app/#demo-player-live)<br>
-Jump to [150 moving previews](https://hurlumhej-vr.web.app/#demo-player-live/mirror-ball), [Stash markers and ratings](https://hurlumhej-vr.web.app/#demo-player-live/stash) or [a close-up of a moving subject](https://hurlumhej-vr.web.app/#demo-player-live/zoom). Recorded in Play 138. In Alpha 163, Native 3D uses Smooth edge by default to reduce flicker along moving outlines.
+Jump to [150 moving previews](https://hurlumhej-vr.web.app/#demo-player-live/mirror-ball), [Stash markers and ratings](https://hurlumhej-vr.web.app/#demo-player-live/stash) or [a close-up of a moving subject](https://hurlumhej-vr.web.app/#demo-player-live/zoom). Recorded in Play 138.
 
 ## Join the Windows alpha
 
@@ -30,6 +30,14 @@ Jump to [150 moving previews](https://hurlumhej-vr.web.app/#demo-player-live/mir
 
 **[Slim · 1.19 GB · 1 file](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/releases/tag/v0.1.0-alpha.163)**<br>
 Slim connects to your own Stash server only. Allow 10 GB of free space.
+
+## 3D and frame generation in Alpha 163
+
+**Full and Slim both include Native 3D.** It converts regular 2D video to stereo in real time. Smooth edge is on by default to reduce flicker along moving outlines. No separate 3D software is required.
+
+The **Frame generation 2×** switch in Native 3D uses Hurlumhej’s built-in interpolation. It can add one intermediate frame between consecutive video frames at supported playback rates.
+
+**Neither edition includes NVIDIA Video Frame Generation (VFG) or NVIDIA DLSS 5.** The experimental Visual Enhancer shown as “DLSS 5” in some test builds is also excluded.
 
 ## Installation
 
