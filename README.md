@@ -31,6 +31,10 @@ Jump to [150 moving previews](https://hurlumhej-vr.web.app/#demo-player-live/mir
 **[Slim · 1.19 GB · 1 file](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/releases/tag/v0.1.0-alpha.163)**<br>
 Slim connects to your own Stash server only. Allow 10 GB of free space.
 
+**[Download HH Setup 163 for Windows x64](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/releases/download/v0.1.0-alpha.163/HH-Setup-163.exe)** · 248 KB · unsigned
+
+Setup is a separate download for **Full or Slim**. It installs and verifies the extracted player and offers two optional GPU effects. **Already using Alpha 163?** Keep your installation and download only Setup. Close HH and its launcher before you begin.
+
 ## 3D and frame generation in Alpha 163
 
 **Full and Slim both include Native 3D.** It converts regular 2D video to stereo in real time. Smooth edge is on by default to reduce flicker along moving outlines. No separate 3D software is required.
@@ -39,23 +43,34 @@ Slim connects to your own Stash server only. Allow 10 GB of free space.
 
 The **Frame generation 2×** switch in Native 3D uses Hurlumhej’s built-in interpolation. It can add one intermediate frame between consecutive video frames at supported playback rates.
 
-**Neither edition includes NVIDIA Video Frame Generation (VFG) or NVIDIA DLSS 5.** The experimental Visual Enhancer shown as “DLSS 5” in some test builds is also excluded.
+Native 3D works without either add-on. The separate Setup tool can add NVIDIA VFG and the third-party Visual Enhancer. The “DLSS 5” label in HH refers to that Visual Enhancer integration.
 
 ## Installation
 
-**First run only** — Complete steps 1–3 before starting the player. If you already extracted the files, begin at step 2.
+You need 64-bit Windows, an OpenGL 4.5 graphics driver and SteamVR. Select SteamVR under **SteamVR Settings → OpenXR**. You can leave the headset disconnected during setup.
 
-You need current 64-bit Windows, an OpenGL 4.5 graphics driver and SteamVR. In **SteamVR Settings → OpenXR**, select SteamVR as your current runtime. You can leave the headset disconnected during installation and verification.
-
-1. **Extract with [7-Zip](https://www.7-zip.org/).** For Full, put all four parts in one folder and open only `Hurlumhej-Full-163.7z.001`. For Slim, open `Hurlumhej-Slim-163.7z`. Enter the archive password and extract to an empty folder on a local NTFS drive. Open the extracted **Hulumhej Alpha** folder. Run all commands from there.
-2. **Double-click `Install HH.cmd`.** Wait for `HULUMHEJ_INSTALL_PASS`. The first run checks 45 archives and builds the video index. You do not need to install Python or VLC separately.
-3. **Double-click `Verify HH.cmd`.** Look for `HH_ALPHA_CHECK_PASS`. If you see `HH_ALPHA_CHECK_PARTIAL` or a failed check, read the message, address the reported issue and run verification again.
-4. **Choose your library.** For **Demo Stash** in Full, skip to step 5. For **My Stash** in either edition, start your Stash server. With HH closed, run `Configure HH.cmd` and enter the server URL. My Stash starts read-only.
-5. **Connect your headset and start HH.** Once SteamVR sees the headset and both controllers, double-click `Start HH.cmd`. Leave the launcher open. Full lets you choose **Demo Stash** or **My Stash**. Slim opens **My Stash** directly. For My Stash, enter the in-app code from `START HERE.txt` in the PC window. It differs from the archive password.
+1. **Extract the player.** Skip this step if you already have Alpha 163. Download [Full or Slim](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/releases/tag/v0.1.0-alpha.163). For Full, put all four parts in one folder and open only `Hurlumhej-Full-163.7z.001` in [7-Zip](https://www.7-zip.org/). For Slim, open `Hurlumhej-Slim-163.7z`. Enter the archive password and extract to an empty folder on a local NTFS drive, e.g. `D:\HH`.
+2. **[Download HH-Setup-163.exe](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/releases/download/v0.1.0-alpha.163/HH-Setup-163.exe)** and open it. Click **Browse** and choose the extracted **Hulumhej Alpha** folder containing `Start HH.cmd`. You can keep Setup in Downloads.
+3. **Click Install and verify.** On a fresh copy, Setup runs `Install HH.cmd` and waits for `HULUMHEJ_INSTALL_PASS`, then runs `Verify HH.cmd`. An installed copy goes straight to verification. Look for **`HH_ALPHA_CHECK_PASS`**. For a warning or failure, read the message, address the issue and click **Verify again**.
+4. **Choose a library.** For **Demo Stash** in Full, no configuration is needed. For **My Stash** in either edition, start your Stash server. Click **Configure My Stash** and enter its base URL. Close the configuration window when finished. If you have already configured your server, keep your settings.
+5. **Optional** — Install either GPU effect below while HH is closed. You can also add them later.
+6. **Start playback.** Connect the headset and both controllers to SteamVR. In Setup, click **Open HH folder**, then run `Start HH.cmd`. Leave the launcher open. Full offers **Demo Stash** and **My Stash**. Slim opens **My Stash** directly. Enter the My Stash code from `START HERE.txt` in the PC window when prompted. It differs from the archive password.
 
 **Next time**, connect your headset, check SteamVR and run `Start HH.cmd`. Volume starts at zero.
 
-This alpha cannot sign in to Stash or use an API key. If your server requires authentication, keep it enabled and use **Demo Stash** in Full. Enabling writes in My Stash can change ratings, play history and markers.
+**Manual setup** remains available. Run `Install HH.cmd` once, then `Verify HH.cmd` and, for your own server, `Configure HH.cmd`. Continue with step 6.
+
+My Stash starts read-only. Enabling writes can change ratings, play history and markers. This alpha cannot sign in or use an API key. If your server requires authentication, keep it enabled and use **Demo Stash** in Full.
+
+### Optional GPU effects
+
+- **NVIDIA VFG** for smooth slow motion. Use the two NVIDIA links in Setup. Sign in to NGC in your browser if prompted. Download [SDK Core](https://catalog.ngc.nvidia.com/orgs/nvidia/maxine/resources/vfx_sdk_core/-) version `1.3.0.0_windows` and [Video Frame Generation](https://catalog.ngc.nvidia.com/orgs/nvidia/maxine/models/nvvfxvideoframegeneration/-) version `1.3.0.0_lib_windows` from **File Browser**. Keep the two Windows x64 ZIPs together and zipped. Click **Select both ZIPs and test** and Ctrl-click both. After the GPU test passes, restart HH and enable **Native 3D → 3D Setup → Motion → NVIDIA VFG**.
+- **Visual Enhancer 8.0** for image processing. Click **Download and test** to fetch the [third-party v8.0 release](https://github.com/Merserk/dlss5-visual-enhancer/releases/tag/v8.0) from GitHub (498 MB), or **Select a local ZIP**. Allow 2.2 GB free. After the test passes, restart HH and open **Picture → DLSS 5 · Visual Enhancer**. Keep the installation in its original location.
+
+Setup checks each optional download against its expected SHA-256 and tests synthetic frames before enabling the effect. Real playback still needs a headset test.
+
+**Installer SHA-256** for `HH-Setup-163.exe` (unsigned)  
+`cf94d8c348ec277000987d1f645359fb9687d1dbd0fae8499b6b747d438f1808`
 
 ### Can you get from a preview to playback?
 
