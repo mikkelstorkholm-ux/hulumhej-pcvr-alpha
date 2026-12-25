@@ -24,7 +24,7 @@ Jump to [150 moving previews](https://hurlumhej-vr.web.app/#demo-player-live/mir
 ## Download the Windows alpha
 
 **Free open alpha · 18+**  
-**7-Zip password** · `Warp-207-Open`  
+**7-Zip password** · See the community announcement.  
 No invitation or private message required. Both packages include an adult sculpture gallery with accessible files.
 
 **[Full · 7.21 GB · 4 parts](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/releases/tag/v0.1.0-alpha.207)**<br>
@@ -57,7 +57,7 @@ Native 3D works without either add-on. The separate Setup tool can add NVIDIA VF
 
 You need 64-bit Windows, an OpenGL 4.5 graphics driver and SteamVR. Select SteamVR under **SteamVR Settings → OpenXR**. You can leave the headset disconnected during setup.
 
-1. **Extract the player.** Use a new folder for Alpha 207. Download [Full or Slim](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/releases/tag/v0.1.0-alpha.207). For Full, put all four parts in one folder and open only `Hurlumhej-Full-207.7z.001` in [7-Zip](https://www.7-zip.org/). For Slim, open `Hurlumhej-Slim-207.7z`. Enter `Warp-207-Open` and extract to an empty folder on a local NTFS drive, e.g. `D:\HH`.
+1. **Extract the player.** Use a new folder for Alpha 207. Download [Full or Slim](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/releases/tag/v0.1.0-alpha.207). For Full, put all four parts in one folder and open only `Hurlumhej-Full-207.7z.001` in [7-Zip](https://www.7-zip.org/). For Slim, open `Hurlumhej-Slim-207.7z`. Enter the archive password from the community announcement and extract to an empty folder on a local NTFS drive, e.g. `D:\HH`.
 2. **[Download HH-Setup-207.exe](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/releases/download/v0.1.0-alpha.207/HH-Setup-207.exe)** and open it. Click **Browse** and choose the extracted **Hulumhej Alpha** folder containing `Start HH.cmd`. You can keep Setup in Downloads.
 3. **Click Install and verify.** On a fresh copy, Setup runs `Install HH.cmd` and waits for `HULUMHEJ_INSTALL_PASS`, then runs `Verify HH.cmd`. An installed copy goes straight to verification. Look for **`HH_ALPHA_CHECK_PASS`**. For a warning or failure, read the message, address the issue and click **Verify again**.
 4. **Choose a library.** For **Demo Stash** in Full, no configuration is needed. For **My Stash** in either edition, start your Stash server. Click **Configure My Stash** and enter its base URL. Close the configuration window when finished. If you have already configured your server, keep your settings.

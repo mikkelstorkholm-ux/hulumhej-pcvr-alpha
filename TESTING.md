@@ -1,6 +1,6 @@
 # First headset test · Alpha 207
 
-[Download the Windows alpha and follow the installation steps](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/releases/tag/v0.1.0-alpha.207). This free open alpha is for adults (18+). Both editions contain an adult sculpture gallery. The public 7-Zip password is `Warp-207-Open`. Full includes 249 demo clips. Slim comes without a video library and connects to your own Stash server.
+[Download the Windows alpha and follow the installation steps](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/releases/tag/v0.1.0-alpha.207). This free open alpha is for adults (18+). Both editions contain an adult sculpture gallery. Use the 7-Zip password from the community announcement. Full includes 249 demo clips. Slim comes without a video library and connects to your own Stash server.
 
 ## Before your first launch
 
