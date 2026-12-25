@@ -7,7 +7,7 @@
 
 **Hurlumhej** brings your [Stash](https://stashapp.cc/) library into a room in SteamVR. Pick a moving preview out of the air, follow a tag to another clip or jump back to a moment you saved.
 
-**[Download the Windows alpha · 18+](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/releases/tag/v0.1.0-alpha.207)** &nbsp; · &nbsp; **[Installation](#installation)** &nbsp; · &nbsp; [Watch all 20 demos](DEMOS.md) &nbsp; · &nbsp; [Report a test](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/issues/new?template=alpha-feedback.md)
+**[Download the Windows alpha · 18+](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/releases/tag/v0.1.0-alpha.207)** &nbsp; · &nbsp; **[Installation](#installation)** &nbsp; · &nbsp; [Changelog](CHANGELOG.md) &nbsp; · &nbsp; [Watch all 20 demos](DEMOS.md) &nbsp; · &nbsp; [Report a test](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/issues/new?template=alpha-feedback.md)
 
 > **Using your own Stash? Enter `xxx` (three lowercase x’s).**  
 > Choose **My Stash** and enter the code in the Hurlumhej PC window. **Demo Stash** opens without a code.
@@ -41,8 +41,9 @@ Setup is a separate download for **Full or Slim**. It installs and verifies the 
 
 ## What to try in Alpha 207
 
-- Use Warp to follow performers, tags and studios. Pin filters and explore the remaining matches.
-- Under the player’s **⋯** menu, try **Same film** to play up to 16 moments from one scene. Double-click a tile to enlarge it, then double-click the image to return to the grid.
+- **Who else have they worked with?** Pick a performer in Warp and open **Co-stars**, even from a solo scene. Pin a tag to narrow the results. **Show in room** turns the matches into moving previews.
+- **Find a moment without scrubbing.** Open **⋯ → Same movie → 4×4** to play 16 parts of one film side by side. Double-click to go full screen and again to return to the grid.
+- **Try a clip without losing your place.** Grab a preview and hold **Try** with the other controller. Release to go back to your film. On a video wall, drop a preview onto a tile when the border turns green to pin it.
 - Check **Settings → Performance** to change GPU decoding or see where rendering time goes. The FPS panel shows which decoder is actually in use.
 
 ## 3D and frame generation in Alpha 207
