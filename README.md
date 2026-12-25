@@ -9,6 +9,9 @@
 
 **[Download the Windows alpha · 18+](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/releases/tag/v0.1.0-alpha.207)** &nbsp; · &nbsp; **[Installation](#installation)** &nbsp; · &nbsp; [Watch all 20 demos](DEMOS.md) &nbsp; · &nbsp; [Report a test](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/issues/new?template=alpha-feedback.md)
 
+> **Using your own Stash? Enter `xxx` (three lowercase x’s).**  
+> Choose **My Stash** and enter the code in the Hurlumhej PC window. **Demo Stash** opens without a code.
+
 <a href="https://hurlumhej-vr.web.app/#demo-warp"><img src="media/watch-warp.png" width="49%" alt="Watch Warp. Follow a tag without losing your place, 22 seconds."></a>
 <a href="https://hurlumhej-vr.web.app/#demo-video-wall"><img src="media/watch-wall.png" width="49%" alt="Watch Video wall. Expand one clip and return to the grid, 24 seconds."></a>
 
@@ -24,7 +27,7 @@ Jump to [150 moving previews](https://hurlumhej-vr.web.app/#demo-player-live/mir
 ## Download the Windows alpha
 
 **Free open alpha · 18+**  
-Download and extract directly with 7-Zip. No invitation or password is required. Both packages include an adult sculpture gallery with accessible files.
+Download and extract directly with 7-Zip. No invitation or archive password is required. Both packages include an adult sculpture gallery with accessible files.
 
 **[Full · 7.21 GB · 4 parts](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/releases/tag/v0.1.0-alpha.207)**<br>
 **Full includes both Demo Stash (249 clips) and My Stash.** Switch between the demo and your own Stash server in the same installation. The libraries stay separate. Allow 25 GB of free space.
@@ -61,7 +64,7 @@ You need 64-bit Windows, an OpenGL 4.5 graphics driver and SteamVR. Select Steam
 3. **Click Install and verify.** On a fresh copy, Setup runs `Install HH.cmd` and waits for `HULUMHEJ_INSTALL_PASS`, then runs `Verify HH.cmd`. An installed copy goes straight to verification. Look for **`HH_ALPHA_CHECK_PASS`**. For a warning or failure, read the message, address the issue and click **Verify again**.
 4. **Choose a library.** For **Demo Stash** in Full, no configuration is needed. For **My Stash** in either edition, start your Stash server. Click **Configure My Stash** and enter its base URL. Close the configuration window when finished. If you have already configured your server, keep your settings.
 5. **Optional** — Install either GPU effect below while HH is closed. You can also add them later.
-6. **Start playback.** Connect the headset and both controllers to SteamVR. In Setup, click **Open HH folder**, then run `Start HH.cmd`. Leave the launcher open. Full offers **Demo Stash** and **My Stash**. Slim opens **My Stash** directly. Enter the My Stash code `xxx` (lowercase) in the PC window when prompted.
+6. **Start playback.** Connect the headset and both controllers to SteamVR. In Setup, click **Open HH folder**, then run `Start HH.cmd`. Leave the launcher open. Full offers **Demo Stash** and **My Stash**. Slim opens **My Stash** directly. When prompted on your PC, enter **`xxx`** (three lowercase x’s) for **My Stash**.
 
 **Next time**, connect your headset, check SteamVR and run `Start HH.cmd`. Volume starts at zero.
 
